@@ -1,8 +1,3 @@
 # Links
 
-## Tools
-* http://plantuml.sourceforge.net/
-
-## Themes
-* https://github.com/oreillymedia/atlas_tech1c_theme
-* https://github.com/oreillymedia/docbook2htmlbook
+* https://www.usenix.org/legacy/event/osdi10/tech/full_papers/Beaver.pdf
