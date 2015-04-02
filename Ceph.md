@@ -2,7 +2,7 @@
 
 ## Mac
 
-```
+```bash
 git clone git@github.com:ceph/ceph.git
 cd ceph
 ./autogen.sh
