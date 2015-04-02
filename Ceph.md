@@ -15,4 +15,5 @@ brew install fcgi
 # install newest version of https://github.com/fuse4x/fuse4x/downloads
 brew install gperftools
 brew install libatomic_ops
+# impossible to find libaio for mac os x
 ```
